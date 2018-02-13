@@ -17,6 +17,11 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
     - R Cran (GitHub)
     - packages -> structure & installation
 
+
+# R Data import/export
+
+![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
+
 - R overview
     - statistics
     - geostatistics (RandomFields 2D and 3D, )
