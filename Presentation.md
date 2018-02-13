@@ -4,6 +4,12 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 ![R sixth top programming language](https://spectrum.ieee.org/image/MjkyNzIzNQ.jpeg)
 
 # Why R is so popular
+* free and open-source
+* runs on Linux, Windows and MacOS.
+* large community
+* many packages available that are documented
+* can link C, C++, Fortran code
+* great for data analysis (Google, Airbnb, Facebook, Microsoft...)
 
 #
 - R environment
