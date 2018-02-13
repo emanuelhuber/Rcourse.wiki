@@ -11,11 +11,13 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * can link C, C++, Fortran code
 * great for data analysis (Google, Airbnb, Facebook, Microsoft...)
 
-#
-- R environment
-    - Terminal & GUI (RStudio)
-    - R Cran (GitHub)
-    - packages -> structure & installation
+# R Environment
+
+![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
+
+- Terminal & GUI (RStudio)
+- R Cran (GitHub)
+- packages -> structure & installation
 
 
 # R Data import/export
