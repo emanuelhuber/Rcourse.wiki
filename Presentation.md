@@ -1,3 +1,11 @@
+# R - recent trend
+R is ranked in 2017 as the sixth top programming language by the IEEE (Institute of Electrical and Electronics Engineers)
+
+![R sixth top programming language](https://spectrum.ieee.org/image/MjkyNzIzNQ.jpeg)
+
+# Why R is so popular
+
+#
 - R environment
     - Terminal & GUI (RStudio)
     - R Cran (GitHub)
