@@ -12,17 +12,20 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * great for data analysis (Google, Airbnb, Facebook, Microsoft...)
 * high-quality graphics
 
+# Incredible R Data import/export
+
+![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
+
+
 # R Environment
 ## Gui and packages
+> More than 12'000 packages!
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
 
 ## packages -> structure & installation
 
 ![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
 
-# R Data import/export
-
-![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
 
 # R task views
 ![R Cran task view](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rcran-task-view.png)
