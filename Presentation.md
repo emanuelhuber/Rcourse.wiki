@@ -47,6 +47,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
     - linear regression (p-value, R^2)
     - PCA (linear relationship)
     - cluster analysis
+    - dendogram
 * time-series analysis + interpolation + visualisation
     - Example: NF-Fisch, CD-Experiment
     - Gaussian process (`GauProMod`)
@@ -68,6 +69,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * Misc
     - spatial point process
 
+> Understand what you are doing!
 
 # Reporting
 
