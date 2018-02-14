@@ -96,6 +96,8 @@ ends.
 
 > Understand what you are doing!
 
+check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
+
 # Reporting
 
 * publication-quality figures (see also package `ggplot2`)
