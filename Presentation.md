@@ -94,6 +94,13 @@ The additional R packages Vegan (Oksanen et al., 2009), Heatplus
 ends.
 [TP1 Basellandschaft](https://www.baselland.ch/politik-und-behorden/direktionen/bau-und-umweltschutzdirektion/umweltschutz-energie/wasser/wasserversorgung/publikationen/downloads/tp1-karstsysteme.pdf)
 
+> Online flow cytometry measurements were linearly interpolated and then sampled at equal time intervals (15 minutes) using the “approx()” command of the statistical software R39. This was to adjust for minor deviations from the 15 minutes sampling interval in the original data set...
+
+> ...The interpolated time series was then decomposed into a “trend component” (aperiodic dynamic), a “seasonality component” (periodic dynamic; R-code based terminology not related to seasons of the year), and a “remainder component” (noise and dynamics not accounted for by the above two components) using the “stl()” command...
+
+[Nature](https://www.nature.com/articles/srep38462)
+
+
 > Understand what you are doing!
 
 check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
