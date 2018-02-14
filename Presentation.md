@@ -55,8 +55,10 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * Subsurface heterogeneity model
     - Gaussian process (`RandomFields`)
     - `CBRDM`
+* RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
 * Modflow > stochastic simulations
-    - Example: subsurface flow mixing
+    - Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
+    - physically based lumped model to simulate groundwater fluctuations in response to precipitation and pumping: [package ambhasGW](https://cran.r-project.org/package=ambhasGW)  [Sekhar et al. (2017)](www.mdpi.com/2071-1050/10/1/26/pdf)
 * GPR processing
     - Example: RGPR
 * Database 
