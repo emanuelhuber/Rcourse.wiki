@@ -14,3 +14,28 @@
 * `dim()`, `length()`
 * S4
     - `isS4()`, `getSlots()`, `slotNames()`
+
+
+
+
+- R language
+    - Most important:
+        - help() and '?' str() typeof() class()
+        - google: "R Cran plot surface 3D", 
+                  "how to extract rows and columns of a data frame"
+    - document R to Matlab!
+    - Basic object types
+        - data.frame
+        - date and time
+        - spatial data
+    - S3 and S4 classes
+    - source()
+    - plot functions
+        - plot3D
+    - read/write
+
+
+   
+- Output
+    - save figures
+    - save data -> txt, rds
