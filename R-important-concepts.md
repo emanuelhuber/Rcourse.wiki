@@ -15,6 +15,8 @@
 * S4
     - `isS4()`, `getSlots()`, `slotNames()`
 
+# Namespace
+`packageName::functionName()`
 
 
 
