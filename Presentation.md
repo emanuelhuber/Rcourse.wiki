@@ -69,6 +69,28 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * Misc
     - spatial point process
 
+Check
+> In short, pair-wise x-y plots
+were computed between the average baselines of all FCM and
+sensor parameters for a first visual observation of any apparent
+correlations. The pair-wise correlations between the full base-
+lines of all parameters were then quantified by the computation
+of Pearson’s correlation coefficients (PCC, linear relationship)
+and Spearman’s rank correlation coefficients (monotonic rela-
+tionship) after standardization of the FCM and sensor data sets
+(see Section 8 in supplementary information). The significance
+of the correlations was assessed by the computation of p-values
+at 95% confidence level. The pair-wise coefficients were displayed
+in a heat map for efficient representation of the gradients in pos-
+itive and inverse correlations between parameters, and for rapid
+identification of the pre-dominant correlations. In this heat map,
+the parameters were reordered by hierarchical clustering using the
+Ward algorithm (see Section 8 in supplementary information).
+The additional R packages Vegan (Oksanen et al., 2009), Heatplus
+(Ploner, 2011), and Heatmap.plus (Day, 2007) were used to these
+ends.
+[TP1 Basellandschaft](https://www.baselland.ch/politik-und-behorden/direktionen/bau-und-umweltschutzdirektion/umweltschutz-energie/wasser/wasserversorgung/publikationen/downloads/tp1-karstsysteme.pdf)
+
 > Understand what you are doing!
 
 # Reporting
