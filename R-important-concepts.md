@@ -1,4 +1,6 @@
 # Object types
+![object types](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/object_types.png)
+
 * numeric, matrix, list, data.frame
 * S3 and S4 classes
     * date and time 
