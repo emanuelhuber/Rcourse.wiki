@@ -40,8 +40,10 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 
 # Analysis/processing/modelling
 
+* Data tidying
+    - [cheat sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
 * data analysis
-    - statistics
+    - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
     - linear regression
     - boxplot
     - linear regression (p-value, R^2)
@@ -51,15 +53,24 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * time-series analysis + interpolation + visualisation
     - Example: NF-Fisch, CD-Experiment
     - Gaussian process (`GauProMod`)
-* R is a GIS software (sp, rgeos, raster, rgdal)
+    - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
+    - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
+* [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal)
     - download tiles webgis of Italy region
+    - spatial interpolation
+        - [gstat](http://rspatial.org/analysis/rst/4-interpolation.html)
+        - [ipdw](https://cran.r-project.org/web/packages/ipdw/vignettes/ipdw2.html)
+        - [automap package](http://www.numbertheory.nl/2013/02/17/automatic-spatial-interpolation-with-r-the-automap-package/)
+        - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
 * Subsurface heterogeneity model
     - Gaussian process (`RandomFields`)
     - `CBRDM`
 * Groundwater head interpolation
     - GauProMod with border constraint
 
-* RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
+* Catchment flow simulation
+    * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
+    * `topmodel` and `dynatopmodel` packages
 * Modflow > stochastic simulations
     - Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
     - physically based lumped model to simulate groundwater fluctuations in response to precipitation and pumping: [package ambhasGW](https://cran.r-project.org/package=ambhasGW)  [Sekhar et al. (2017)](www.mdpi.com/2071-1050/10/1/26/pdf)
