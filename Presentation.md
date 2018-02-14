@@ -72,28 +72,14 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * publication-quality figures (see also package `ggplot2`)
 * Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
 * interactive web apps (package `shiny`)
+* R package (code and/or data)
 
+# Github
+*github*
+> Facebook for geeks. Instead of uploading videos of your cat, you upload software.” – Wired Magazine
+> a web-based hosting service for version control using git
 
+*git*
+> a free and open source distributed version control system
 
     
-- R language
-    - Most important:
-        - help() and '?' str() typeof() class()
-        - google: "R Cran plot surface 3D", 
-                  "how to extract rows and columns of a data frame"
-    - document R to Matlab!
-    - Basic object types
-        - data.frame
-        - date and time
-        - spatial data
-    - S3 and S4 classes
-    - source()
-    - plot functions
-        - plot3D
-    - read/write
-
-
-   
-- Output
-    - save figures
-    - save data -> txt, rds
