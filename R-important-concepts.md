@@ -10,3 +10,5 @@
 * `class()`
 * `name()`
 * `dim()`, `length()`
+* S4
+    - `isS4()`, `getSlots()`, `slotNames()`
