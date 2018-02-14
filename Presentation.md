@@ -86,4 +86,9 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 > a free and open source distributed version control system
 
 ![github2](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/distributed-vc.png)
+
+- public/private repository
+- version control
+- project website
+- fork, clone, pull request, merge request
     
