@@ -38,40 +38,43 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
  
 -> from the raw data to report/publication figure through data analysis/processing
 
+# Analysis/processing/modelling
 
-
-
-
-- R overview
+* data analysis
     - statistics
-    - geostatistics (RandomFields 2D and 3D, )
-    - signal processing
+    - linear regression
+    - boxplot
+    - linear regression (p-value, R^2)
+    - PCA (linear relationship)
+    - cluster analysis
+* time-series analysis + interpolation + visualisation
+    - Example: NF-Fisch, CD-Experiment
+    - Gaussian process (`GauProMod`)
+* R is a GIS software (sp, rgeos, raster, rgdal)
+    - download tiles webgis of Italy region
+* Subsurface heterogeneity model
+    - Gaussian process (`RandomFields`)
+    - `CBRDM`
+* Modflow > stochastic simulations
+    - Example: subsurface flow mixing
+* GPR processing
+    - Example: RGPR
+* Database 
+    - extract and visualise data
+    - quality control > detect "outliers", bad quality data, errors
+    - text analysis
+* Misc
     - spatial point process
-    
-- R for AUG
-    - Reproducible research/workflow 
-      -> from the raw data to report/publication figure through data analysis/processing
-      -> Konkrete Beispiele folgen
-    - Applications
-        - data analysis
-          -> statistics
-          -> time-series analysis + interpolation + visualisation
-          Example: NF-Fisch, CD-Experiment
-        - GIS analysis (sp, rgeos, raster, rgdal)
-          -> application: download tiles webgis of Italy region
-        - Modflow > stochastic simulations
-          Example: subsurface flow mixing
-        - GPR processing
-          Example: RGPR
-        - Database 
-          -> extract and visualise data
-          -> quality control > detect "outliers", bad quality data, errors
-          -> text analysis
-    - Reporting: 
-      - RMarkdown / knitr
-      - shiny app
-      - publication-quality figures
-      Example: this presentation
+
+
+# Reporting
+
+* publication-quality figures (see also package `ggplot2`)
+* Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
+* interactive web apps (package `shiny`)
+
+
+
     
 - R language
     - Most important:
@@ -90,17 +93,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
     - read/write
 
 
-    
-- Data Analysis (code/example + explanation on the method)
-    - boxplot
-    - linear regression (p-value, R^2)
-    - PCA (linear relationship)
-    - cluster analysis
-    - time-series analysis
-    
+   
 - Output
     - save figures
     - save data -> txt, rds
-    
-- reporting
-    - RMarkdown / knitr etc.
