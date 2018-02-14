@@ -74,7 +74,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * interactive web apps (package `shiny`)
 * R package (code and/or data)
 
-# Github
+# A great tool to maintain your code: github
 ## github <img src="https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/github-logo.png" height="32"/>
 > Facebook for geeks. Instead of uploading videos of your cat, you upload software.
 
