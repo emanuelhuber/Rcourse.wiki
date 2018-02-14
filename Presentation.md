@@ -77,7 +77,9 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 # Github
 *github*
 > Facebook for geeks. Instead of uploading videos of your cat, you upload software.
+
 – *Wired Magazine*
+
 > a web-based hosting service for version control using git
 
 *git*
