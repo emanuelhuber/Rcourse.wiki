@@ -10,20 +10,41 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * many packages available that are documented
 * can link C, C++, Fortran code
 * great for data analysis (Google, Airbnb, Facebook, Microsoft...)
+* high-quality graphics
 
 # R Environment
-
+## Gui and packages
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
 
-- Terminal & GUI (RStudio)
-- R Cran (GitHub)
-- packages -> structure & installation
+## packages -> structure & installation
 
 ![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
 
 # R Data import/export
 
 ![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
+
+# R task views
+![R Cran task view](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rcran-task-view.png)
+**'hydrogeology' is not a task view**
+
+Next: potential use of R for AUG group
+ 
+
+    Nice functionalities
+        data tidying/cleaning 
+        data analysing
+        data processing
+        simulating
+        repotting 
+    reporting (nice figures, reports, packages publication for code and data)
+    ++reproducible workflow++ 
+
+   -> from the raw data to report/publication figure through data analysis/processing
+
+
+
+
 
 - R overview
     - statistics
