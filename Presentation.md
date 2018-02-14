@@ -14,27 +14,27 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 
 # Incredible R Data import/export
 
-![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
+![R data import/export](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/input.png)
 
 
 # R Environment
 ## Gui and packages
 > More than 12'000 packages!
-![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
+![Package](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/packages.png)
 
 ## packages -> structure & installation
 
-![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
+![package structure](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/input/package_structure.jpg)
 
 
 # R task views... I don't see "hydrogeology"?!
-![R Cran task view](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rcran-task-view.png)
+![R Cran task view](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/rcran-task-view.png)
 
 
 # Potential use of R for AUG group
 **Nice tools**
 
-![workflow](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/workflow.png)
+![workflow](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/workflow.png)
  
 -> from the raw data to report/publication figure through data analysis/processing
 
@@ -75,14 +75,14 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * R package (code and/or data)
 
 # Github
-## github ![github](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/github-logo.png  =32x)
+## github ![github](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/input/github-logo.png  =32x)
 > Facebook for geeks. Instead of uploading videos of your cat, you upload software.
 
 – *Wired Magazine*
 
 > a web-based hosting service for version control using git
 
-## git ![git](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/git-logo.png =32x)
+## git ![git](https://github.com/emanuelhuber/Rcourse/gh-pages/imgPres/input/git-logo.png =32x)
 > a free and open source distributed version control system
 
     
