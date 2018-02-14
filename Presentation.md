@@ -59,6 +59,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
     - download tiles webgis of Italy region
     - spatial interpolation
         - [gstat](http://rspatial.org/analysis/rst/4-interpolation.html)
+        - [gstat](https://rpubs.com/nabilabd/118172)
         - [ipdw](https://cran.r-project.org/web/packages/ipdw/vignettes/ipdw2.html)
         - [automap package](http://www.numbertheory.nl/2013/02/17/automatic-spatial-interpolation-with-r-the-automap-package/)
         - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
