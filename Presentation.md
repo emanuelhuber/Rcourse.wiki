@@ -30,15 +30,14 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 
 Next: potential use of R for AUG group
  
-
-    Nice functionalities
-        data tidying/cleaning 
-        data analysing
-        data processing
-        simulating
-        repotting 
-    reporting (nice figures, reports, packages publication for code and data)
-    ++reproducible workflow++ 
+* Nice tools
+    * data tidying/cleaning 
+    * data analysis
+    * data processing
+    * modeling/simulation
+    * reporting 
+* reporting (nice figures, reports, packages publication for code and data)
+* ++reproducible workflow++ 
 
    -> from the raw data to report/publication figure through data analysis/processing
 
