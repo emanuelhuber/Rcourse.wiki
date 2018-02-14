@@ -27,11 +27,11 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 ![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
 
 
-# R task views
+# R task views... I don't see "hydrogeology"?!
 ![R Cran task view](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rcran-task-view.png)
-**'hydrogeology' is not a task view**
 
-Next: potential use of R for AUG group
+
+# Potential use of R for AUG group
  
 * Nice tools
     * data tidying/cleaning 
