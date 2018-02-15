@@ -124,16 +124,19 @@ check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 * interactive web apps (package `shiny`)
 * R package (code and/or data)
 
-# A great tool to maintain your code: github
-## github <img src="https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/github-logo.png" height="32"/>
-> Facebook for geeks. Instead of uploading videos of your cat, you upload software.
+# Great tool for coding, reporting and code maintaining
 
+## RStudio
+* package creation and development
+* reporting with Rmarkdown
+
+
+## github <img src="https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/github-logo.png" height="32"/> and git <img src="https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/git-logo.png" height="32"/>
+> github = Facebook for geeks. Instead of uploading videos of your cat, you upload software.
 – *Wired Magazine*
-
 > a web-based hosting service for version control using git
 
-## git <img src="https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/git-logo.png" height="32"/>
-> a free and open source distributed version control system
+> git = a free and open source distributed version control system
 
 ![github2](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/distributed-vc.png)
 
