@@ -43,6 +43,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * Data tidying
     - [cheat sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
     - [tutorial](http://garrettgman.github.io/tidying/)
+    - [check that](https://blog.rstudio.com/2014/07/22/introducing-tidyr/)
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
     - linear regression
