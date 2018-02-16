@@ -161,3 +161,28 @@ check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 
 > Version control means everyone can see every stupid mistake I’ve ever made (Karl Broman)
     
+## Reproducible research (1)
+
+> Karl -- this is very interesting ,
+> however you used an old version of
+> the data (n=143 rather than n=226).
+>
+> I'm really sorry you did all that
+> work on the incomplete dataset.
+> 
+> Bruce
+
+from Karl Broman
+
+## Reproducible research (2)
+from Karl Broman
+
+0. Separate the raw data from everything (and don't modify them)
+1. Organize your data & code
+2. Everything with a script
+3. Automate the process (GNU Make)
+4. Turn scripts into reproducible reports
+5. Turn repeated code into functions
+6. Create a package/module
+7. Use version control (git/GitHub)
+8. Pick a license, any license
