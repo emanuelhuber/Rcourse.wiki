@@ -54,7 +54,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
     - linear regression (p-value, R^2)
     - PCA (linear relationship)
     - [cluster analysis](http://www.sthda.com/english/articles/25-cluster-analysis-in-r-practical-guide/111-types-of-clustering-methods-overview-and-quick-start-r-code/)
-         - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning)
+         - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning), [another tutorial](https://rpubs.com/gaston/dendrograms)
          - k-means algorithm
 * time-series analysis + interpolation + visualisation
     - Example: NF-Fisch, CD-Experiment
