@@ -184,5 +184,5 @@ from Karl Broman
 4. Turn scripts into reproducible reports
 5. Turn repeated code into functions
 6. Create a package/module
-7. Use version control (git/GitHub)
+7. Use version control (git/GitHub), no more "really_true_final_2EH5b.doc"
 8. Pick a license, any license
