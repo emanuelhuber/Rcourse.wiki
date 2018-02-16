@@ -41,6 +41,8 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 # Analysis/processing/modelling
 
 * Data tidying
+
+    - Concepts of data tidying are well explained in the chapter [Data Tidying](http://garrettgman.github.io/tidying/) from the book Data science with R. It uses the R package `tidyr`
     - [cheat sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
     - [tutorial](http://garrettgman.github.io/tidying/)
     - [check that](https://blog.rstudio.com/2014/07/22/introducing-tidyr/)
