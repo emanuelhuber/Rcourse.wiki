@@ -38,16 +38,15 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
  
 -> from the raw data to report/publication figure through data analysis/processing
 
-# Analysis/processing/modelling
+# Data cleaning and tidying 
+- Concepts of data tidying are well explained in the chapter [Data Tidying](http://garrettgman.github.io/tidying/) from the book Data science with R. It uses the R package `tidyr`
+- [cheat sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
+- [tutorial](http://garrettgman.github.io/tidying/)
+- [check that](https://blog.rstudio.com/2014/07/22/introducing-tidyr/)
+- a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
+- regular expression [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf)
 
-* Data tidying
-
-    - Concepts of data tidying are well explained in the chapter [Data Tidying](http://garrettgman.github.io/tidying/) from the book Data science with R. It uses the R package `tidyr`
-    - [cheat sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
-    - [tutorial](http://garrettgman.github.io/tidying/)
-    - [check that](https://blog.rstudio.com/2014/07/22/introducing-tidyr/)
-    - a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
-    - regular expression [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf)
+# Data analysis and processing
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
     - linear regression
@@ -55,7 +54,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
     - linear regression (p-value, R^2)
     - PCA (linear relationship)
     - cluster analysis
-    - dendogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning)
+    - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning)
 * time-series analysis + interpolation + visualisation
     - Example: NF-Fisch, CD-Experiment
     - Gaussian process (`GauProMod`)
@@ -69,28 +68,39 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
         - [ipdw](https://cran.r-project.org/web/packages/ipdw/vignettes/ipdw2.html)
         - [automap package](http://www.numbertheory.nl/2013/02/17/automatic-spatial-interpolation-with-r-the-automap-package/)
         - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
-* Subsurface heterogeneity model
-    - Gaussian process (`RandomFields`)
-    - `CBRDM`
-* Groundwater head interpolation
-    - GauProMod with border constraint
-
-* Catchment flow simulation
-    * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
-    * `topmodel` and `dynatopmodel` packages
-* Modflow > stochastic simulations
-    - Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
-    - physically based lumped model to simulate groundwater fluctuations in response to precipitation and pumping: [package ambhasGW](https://cran.r-project.org/package=ambhasGW)  [Sekhar et al. (2017)](www.mdpi.com/2071-1050/10/1/26/pdf)
 * GPR processing
     - Example: RGPR
 * Database 
     - extract and visualise data
     - quality control > detect "outliers", bad quality data, errors
     - text analysis
+    - cf. Regli et al. 2002 (?)
+
+# Modeling
+
+* Subsurface heterogeneity model
+    - Gaussian process (`RandomFields`)
+    - `CBRDM`
+* Groundwater head interpolation
+    - GauProMod with border constraint
+* Catchment flow simulation
+    * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
+    * `topmodel` and `dynatopmodel` packages
+* Modflow > stochastic simulations
+    - Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
+    - physically based lumped model to simulate groundwater fluctuations in response to precipitation and pumping: [package ambhasGW](https://cran.r-project.org/package=ambhasGW)  [Sekhar et al. (2017)](www.mdpi.com/2071-1050/10/1/26/pdf)
 * Misc
     - spatial point process
 
-Check
+# Reporting
+
+* publication-quality figures (see also package `ggplot2`)
+* Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
+* interactive web apps (package `shiny`)
+* R package (code and/or data)
+
+
+# Check
 > In short, pair-wise x-y plots
 were computed between the average baselines of all FCM and
 sensor parameters for a first visual observation of any apparent
@@ -123,12 +133,7 @@ ends.
 
 check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 
-# Reporting
 
-* publication-quality figures (see also package `ggplot2`)
-* Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
-* interactive web apps (package `shiny`)
-* R package (code and/or data)
 
 # Great tool for coding, reporting and code maintaining
 
