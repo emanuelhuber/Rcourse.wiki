@@ -50,7 +50,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
     - linear regression
-    - boxplot
+    - [boxplot](https://cran.r-project.org/web/packages/beanplot/vignettes/beanplot.pdf)
     - linear regression (p-value, R^2)
     - PCA (linear relationship)
     - cluster analysis
