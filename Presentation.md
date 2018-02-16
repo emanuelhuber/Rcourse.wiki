@@ -156,4 +156,8 @@ check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 - version control
 - project website
 - fork, clone, pull request, merge request
+
+> Open source means everyone can see my stupid mistakes (Karl Broman)
+
+> Version control means everyone can see every stupid mistake I’ve ever made (Karl Broman)
     
