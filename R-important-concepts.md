@@ -4,6 +4,7 @@
 * numeric, matrix, list, data.frame
 * S3 and S4 classes
     * date and time 
+        [good tutorial](http://biostat.mc.vanderbilt.edu/wiki/pub/Main/ColeBeck/datestimes.pdf)
     * spatial data
 
 # Functions to understand your data
