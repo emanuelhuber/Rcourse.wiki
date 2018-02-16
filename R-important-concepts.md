@@ -7,6 +7,8 @@
     * spatial data
 
 # Functions to understand your data
+* `class()`
+* `unclass()`
 * `typeof()`
 * `str()`
 * `class()`
