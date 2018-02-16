@@ -44,7 +44,7 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 - [tutorial](http://garrettgman.github.io/tidying/)
 - [check that](https://blog.rstudio.com/2014/07/22/introducing-tidyr/)
 - a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
-- regular expression [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf)
+- regular expression [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf), [tutorial](https://rstudio-pubs-static.s3.amazonaws.com/74603_76cd14d5983f47408fdf0b323550b846.html)
 
 # Data analysis and processing
 * data analysis
