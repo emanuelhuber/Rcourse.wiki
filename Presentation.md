@@ -33,7 +33,9 @@ Here example of a package documentation page
 
 
 # Potential use of R for AUG group
-**One tool for everything**
+* all-in-one tool
+* no licence 
+* teaching/research/reporting
 
 ![workflow](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/workflow.png)
  
