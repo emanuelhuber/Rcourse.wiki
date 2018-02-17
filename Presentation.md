@@ -85,7 +85,7 @@ Example with fake data
     ![not tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_messy.png)
 * Tidy data
     ```r
-    x_tidy <- tidyr::spread(x, COMPONENT, VALUE)
+    x_tidy <- tidyr::spread(x, parameter, value)
     ```
     ![tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_tidy.png)
 
