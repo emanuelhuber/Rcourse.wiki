@@ -19,6 +19,12 @@ IEEE = Institute of Electrical and Electronics Engineers
 # R packages - documentation
 Here example of a package documentation page: `https://cran.r-project.org/web/packages/sp/index.html`
 
+![Doc00](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_00.png)
+![Doc01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_01.png)
+![Doc02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_02.png)
+![Doc03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_03.png)
+![Doc04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_04.png)
+
 ## R packages - code source
 
 ![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
