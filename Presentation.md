@@ -57,6 +57,21 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 - a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
 - regular expression [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf), [tutorial](https://rstudio-pubs-static.s3.amazonaws.com/74603_76cd14d5983f47408fdf0b323550b846.html)
 
+
+### Data cleaning
+* remove rows/columns
+* rename variables
+* detect typo error (example dendrogram)
+
+### Data tidy
+
+Tidy data satisfies three rules ([see Data Science with R](http://garrettgman.github.io/tidying/)):
+ * Each variable in the data set is placed in its own column
+ * Each observation is placed in its own row
+ * Each value is placed in its own cell
+
+**example data from tutorial**
+
 # Data analysis and processing
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
