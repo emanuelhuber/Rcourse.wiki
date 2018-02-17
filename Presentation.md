@@ -60,8 +60,17 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 
 ### Data cleaning
 * remove rows/columns
-* rename variables
-* detect typo error (example dendrogram)
+* rename variables: `1872/Coffein`, `SQ_Coffein`, `COFFEIN`, `coffein`, `Coffein` -> `coffein`
+    ```r
+    pattern <- "^SQ_|^[[:digit:]]+/"
+    x$COMPONENT <- sub(pattern, "", x$COMPONENT)
+    x$COMPONENT <- tolower(x$COMPONENT)
+    ```
+* detect typo error (example dendrogram):
+    - 
+    ![dendrogram](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_cleaning_dendrogram.png)
+
+
 
 ### Data tidy
 
@@ -70,7 +79,13 @@ Tidy data satisfies three rules ([see Data Science with R](http://garrettgman.gi
  * Each observation is placed in its own row
  * Each value is placed in its own cell
 
-**example data from tutorial**
+Example with fake data
+
+* "Messy" data
+    ![not tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_messy.png)
+* Tidy data
+    ![tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_tidy.png)
+
 
 # Data analysis and processing
 * data analysis
@@ -88,7 +103,6 @@ Tidy data satisfies three rules ([see Data Science with R](http://garrettgman.gi
     - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
     - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
 * [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal)
-    [geocomputation with R](https://geocompr.robinlovelace.net/preface.html)
     - download tiles webgis of Italy region
     - spatial interpolation
         - [gstat](http://rspatial.org/analysis/rst/4-interpolation.html)
