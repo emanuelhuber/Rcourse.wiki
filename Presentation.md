@@ -107,7 +107,7 @@ Example with fake data
     - Gaussian process (`GauProMod`)
     - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
     - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
-* [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal)
+* [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf`
     - download tiles webgis of Italy region
     - spatial interpolation
         - [gstat](http://rspatial.org/analysis/rst/4-interpolation.html)
