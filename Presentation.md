@@ -1,5 +1,5 @@
-# R - recent trend
-R is ranked in 2017 as the sixth top programming language by the IEEE (Institute of Electrical and Electronics Engineers)
+# Programming language ranking by the IEEE (2017)
+IEEE = Institute of Electrical and Electronics Engineers
 
 ![R sixth top programming language](https://spectrum.ieee.org/image/MjkyNzIzNQ.jpeg)
 
@@ -14,17 +14,21 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 
 # R Environment
 ## Gui and packages
-> More than 12'000 packages!
+
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
 
 ## R packages - documentation
+Here example of a package documentation page
 
 ## R packages - code source
 
 ![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
 
 
-# R task views... I don't see "hydrogeology"?!
+# R task views
+* **More than 12'000 packages!**
+* Where is the "hydrogeology" task?!
+
 ![R Cran task view](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rcran-task-view.png)
 
 
