@@ -25,10 +25,6 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 ![Doc03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_03.png)
 ![Doc04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_04.png)
 
-## R packages - code source
-
-![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
-
 
 # R task views
 * **More than 12'000 packages!**
@@ -41,10 +37,11 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 * all-in-one tool
 * no licence 
 * teaching/research/reporting
+* automation and reproducible workflow
 
 ![workflow](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/workflow.png)
  
--> from the raw data to report/publication figure through data analysis/processing
+
 
 # Incredible R Data import/export
 
