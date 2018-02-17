@@ -78,6 +78,7 @@ Here example of a package documentation page
         - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
 * GPR processing
     - Example: RGPR
+* [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
 * Database 
     - extract and visualise data
     - quality control > detect "outliers", bad quality data, errors
