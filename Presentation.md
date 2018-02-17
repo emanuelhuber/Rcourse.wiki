@@ -81,6 +81,7 @@ Here example of a package documentation page
 * Seismic data
     - [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
     - [eisis package](https://www.earth-surf-dynam-discuss.net/esurf-2017-75/esurf-2017-75.pdf)
+    - [talk](http://www.unc.edu/~leesj/FETCH/GRAB/Vignettes/whyRbeam.pdf)
 * Database 
     - extract and visualise data
     - quality control > detect "outliers", bad quality data, errors
