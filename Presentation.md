@@ -33,7 +33,7 @@ Here example of a package documentation page
 
 
 # Potential use of R for AUG group
-**Nice tools**
+**One tool for everything**
 
 ![workflow](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/workflow.png)
  
@@ -78,7 +78,9 @@ Here example of a package documentation page
         - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
 * GPR processing
     - Example: RGPR
-* [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
+* Seismic data
+    - [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
+    - [eisis package](https://www.earth-surf-dynam-discuss.net/esurf-2017-75/esurf-2017-75.pdf)
 * Database 
     - extract and visualise data
     - quality control > detect "outliers", bad quality data, errors
