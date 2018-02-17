@@ -17,7 +17,9 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 > More than 12'000 packages!
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
 
-## packages -> structure & installation
+## R packages - documentation
+
+## R packages - code source
 
 ![package structure](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/package_structure.jpg)
 
