@@ -12,11 +12,6 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 * great for data analysis (Google, Airbnb, Facebook, Microsoft...)
 * high-quality graphics
 
-# Incredible R Data import/export
-
-![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
-
-
 # R Environment
 ## Gui and packages
 > More than 12'000 packages!
@@ -37,6 +32,12 @@ R is ranked in 2017 as the sixth top programming language by the IEEE (Institute
 ![workflow](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/workflow.png)
  
 -> from the raw data to report/publication figure through data analysis/processing
+
+# Incredible R Data import/export
+
+![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
+
+
 
 # Data cleaning and tidying 
 - Concepts of data tidying are well explained in the chapter [Data Tidying](http://garrettgman.github.io/tidying/) from the book Data science with R. It uses the R package `tidyr`
