@@ -12,13 +12,12 @@ IEEE = Institute of Electrical and Electronics Engineers
 * great for data analysis (Google, Airbnb, Facebook, Microsoft...)
 * high-quality graphics
 
-# R Environment
-## Gui and packages
+# R Environment: GUI and packages
 
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
 
-## R packages - documentation
-Here example of a package documentation page
+# R packages - documentation
+Here example of a package documentation page: `https://cran.r-project.org/web/packages/sp/index.html`
 
 ## R packages - code source
 
