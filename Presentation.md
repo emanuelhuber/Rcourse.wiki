@@ -67,7 +67,6 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
     x$COMPONENT <- tolower(x$COMPONENT)
     ```
 * detect typo error (example dendrogram):
-    - 
     ![dendrogram](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_cleaning_dendrogram.png)
 
 
