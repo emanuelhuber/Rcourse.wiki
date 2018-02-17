@@ -115,6 +115,9 @@ Example with fake data
         - [ipdw](https://cran.r-project.org/web/packages/ipdw/vignettes/ipdw2.html)
         - [automap package](http://www.numbertheory.nl/2013/02/17/automatic-spatial-interpolation-with-r-the-automap-package/)
         - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
+![switzerland regional demographics](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
+[link](https://timogrossenbacher.ch/2016/12/beautiful-thematic-maps-with-ggplot2-only/)
+
 * GPR processing
     - Example: RGPR
 * Seismic data
