@@ -60,16 +60,16 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 
 
 ### Data cleaning
-![not tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_messy.png)
+![not tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_messy_bad.png)
 
 * remove rows/columns
-* rename variables: `1872/Coffein`, `SQ_Coffein`, `COFFEIN`, `coffein`, `Coffein` -> `coffein`
+* rename variables: `Head`, `RIV_head`, `324/head`, `head`, `HEAD` -> `head`
     ```r
     pattern <- "^SQ_|^[[:digit:]]+/"
-    x$COMPONENT <- sub(pattern, "", x$COMPONENT)
-    x$COMPONENT <- tolower(x$COMPONENT)
+    x$COMPONENT <- sub(pattern, "", x$parameter)
+    x$COMPONENT <- tolower(x$parameter)
     ```
-* detect typo error (example dendrogram):
+* detect typo errors:
     ![dendrogram](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_cleaning_dendrogram.png)
 
 
