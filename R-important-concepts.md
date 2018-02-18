@@ -4,6 +4,8 @@ Note <-, the directional “arrow” assignment symbol which creates a new objec
 
 If you require help on any function, use the help command, e.g. help(plot). Because R users love being concise, this can also be written as ?plot. Feel free to use it at any point you would like more detail on a specific function (although R’s help files are famously cryptic for the un-initiated). Help on more general terms can be found using the ?? symbol. To test this, try typing ??regression.
 
+[check](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)
+
 # Object types
 ![object types](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/object_types.png)
 
