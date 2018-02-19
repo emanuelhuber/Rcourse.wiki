@@ -128,7 +128,8 @@ Example with fake data
 
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
 
-* `sf` package for spatial vector data. Binds to GDAL for reading and writing data, to GEOS for geometrical operations, and to Proj.4 for projection conversions and datum
+* `sf` package for spatial vector data. Binds to GDAL for reading and writing data, to GEOS for geometrical operations, and to Proj.4 for projection conversions and datum 
+    *will remplace sp/rgeos/rgdal in the long term* [link](https://github.com/r-spatial/sf/wiki/migrating)
 * `raster` package for raster, multi-band raster, ...
 * packages to interact with existing GIS software [link](http://jwhollister.com/r_landscape_tutorial/tutorial.html)
     * spgrass6: Provides an interface between R and GRASS 6+. Allows for running R from within GRASS as well as running GRASS from within R.
