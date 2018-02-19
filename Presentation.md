@@ -186,8 +186,13 @@ Feature projection
 * Subsurface heterogeneity model
     - Gaussian process (`RandomFields`)
     - `CBRDM`
-* Groundwater head interpolation
-    - GauProMod with border constraint
+## Groundwater head interpolation
+`GauProMod` with border constraint
+Gaussian process (Kriging)
+See [Kuhlman and Igusquiza (2010)](https://doi.org/10.1016/j.jhydrol.2010.01.002)
+
+![RMODFLOW - close-up](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GP_head_interpolation.png)
+
 * Catchment flow simulation
     * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
     * `topmodel` and `dynatopmodel` packages
