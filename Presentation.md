@@ -98,6 +98,8 @@ Example with fake data
 
 
 # Data analysis and processing
+
+## Data analysis
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
     - linear regression
@@ -107,12 +109,22 @@ Example with fake data
     - [cluster analysis](http://www.sthda.com/english/articles/25-cluster-analysis-in-r-practical-guide/111-types-of-clustering-methods-overview-and-quick-start-r-code/)
          - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning), [another tutorial](https://rpubs.com/gaston/dendrograms)
          - k-means algorithm
-* time-series analysis + interpolation + visualisation
+
+## time-series analysis + interpolation + visualisation
+### Groundwater head from FEFLOW
+`P:/RKurs/...`
+![time_series_head_analysis01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis01.png)
+![time_series_head_analysis02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis02.png)
+![time_series_head_analysis03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis03.png)
+![time_series_head_analysis04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis04.png)
+
+
     - Example: NF-Fisch, CD-Experiment
     - Gaussian process (`GauProMod`)
     - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
     - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
-* [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
+
+### [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
       [chapter 2 - geocomputation with R](https://bookdown.org/robinlovelace/geocompr/spatial-class.html)
     - download tiles webgis of Italy region
     - spatial interpolation
@@ -124,19 +136,18 @@ Example with fake data
 ![switzerland regional demographics](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
 [link](https://timogrossenbacher.ch/2016/12/beautiful-thematic-maps-with-ggplot2-only/)
 
-### Groundwater head from FEFLOW
-`P:/RKurs/...`
-![time_series_head_analysis01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis01.png)
-![time_series_head_analysis02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis02.png)
-![time_series_head_analysis03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis03.png)
-![time_series_head_analysis04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis04.png)
-* GPR processing
+
+
+
+## GPR data processing
     - Example: RGPR
-* Seismic data
+
+## Seismic data
     - [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
     - [eisis package](https://www.earth-surf-dynam-discuss.net/esurf-2017-75/esurf-2017-75.pdf)
     - [talk](http://www.unc.edu/~leesj/FETCH/GRAB/Vignettes/whyRbeam.pdf)
-* Database 
+
+## Database 
     - extract and visualise data
     - quality control > detect "outliers", bad quality data, errors
     - text analysis
