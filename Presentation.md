@@ -141,8 +141,12 @@ Example with fake data
 [link](http://sharpsightlabs.com/blog/mapping-san-francisco-crime/)
 
 
-## GPR data processing
-    - Example: RGPR
+## GPR data processing `RGPR`
+![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing01.png)    
+![GPR data processing02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing02.png) 
+
+[source](https://github.com/emanuelhuber/RGPR)
+[tutorial](http://emanuelhuber.github.io/RGPR/)
 
 ## Seismic data
     - [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
