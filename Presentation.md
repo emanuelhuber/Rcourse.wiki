@@ -5,7 +5,7 @@ IEEE = Institute of Electrical and Electronics Engineers
 ![R sixth top programming language](https://spectrum.ieee.org/image/MjkyNzIzNQ.jpeg)
 
 # Why R is so popular
-* free and open-source
+* free and open-source (no licence)
 * runs on Linux, Windows and MacOS.
 * large community
 * many packages available that are documented
@@ -16,15 +16,6 @@ IEEE = Institute of Electrical and Electronics Engineers
 # R Environment: GUI and packages
 
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
-
-# R packages - documentation
-Here example of a package documentation page: `https://cran.r-project.org/web/packages/sp/index.html`
-
-![Doc00](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_00.png)
-![Doc01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_01.png)
-![Doc02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_02.png)
-![Doc03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_03.png)
-![Doc04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_04.png)
 
 
 # R task views
