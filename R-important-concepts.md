@@ -67,7 +67,13 @@ See [getting help with R](https://www.r-project.org/help.html)
 # Namespace
 `packageName::functionName()`
 
+# pipe
+`%>%`
 
+```r
+third(second(first(x)))
+first(x) %>% second %>% third
+```
 
 - R language
     - Most important:
