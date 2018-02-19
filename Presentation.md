@@ -185,10 +185,16 @@ Feature projection
     - [talk](http://www.unc.edu/~leesj/FETCH/GRAB/Vignettes/whyRbeam.pdf)
 
 ## Database 
-    - extract and visualise data
-    - quality control > detect "outliers", bad quality data, errors
-    - text analysis
-    - cf. Regli et al. 2002 (?)
+- quality control: detect "outliers", bad quality data, errors
+- statistics, plots, reporting
+- [text analytic meet geosciences](https://paulhcleverley.com/2017/05/28/text-analytics-meets-geoscience/)
+    ![text analysis drilling report](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/text_analyse_drilling_report.png) from [https://arxiv.org/abs/1712.01476](https://arxiv.org/abs/1712.01476)
+- Regli et al. (2002) Interpretation of drill core and georadar data of coarse gravel deposits [doi:10.1016/S0022-1694(01)00531-5](https://doi.org/10.1016/S0022-1694(01)00531-5)
+
+## Misc
+* Package [`rioja`](https://cran.r-project.org/web/packages/rioja/): Functions for the analysis of Quaternary science data, including
+constrained clustering, WA, WAPLS, IKFA, MLRC and MAT transfer
+functions, and stratigraphic diagrams.
 
 # Modeling
 
