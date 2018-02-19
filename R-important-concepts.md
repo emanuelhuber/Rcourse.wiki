@@ -1,19 +1,4 @@
-# Main differences to MATLAB
-
-* `x <- x + 10` instead of `x = x + 10`
-* Matrices A: `A[1, 3]` instead of `A()`
-* comments with `#` instead of `%`
-* use `{` in the loop
-    ```r
-    for(i in 1:10){
-      # my code here
-    }
-    ```
-[Matlab - R](https://cran-r.c3sl.ufpr.br/doc/contrib/Hiebeler-matlabR.pdf)
-
-# Documentation
-
-## R packages - documentation
+# R packages
 Here example of a package documentation page: `https://cran.r-project.org/web/packages/sp/index.html`
 
 ![Doc00](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_00.png)
@@ -21,8 +6,6 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 ![Doc02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_02.png)
 ![Doc03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_03.png)
 ![Doc04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_04.png)
-
-
 
 ## Getting help
 * get help on the function `plot()`: 
@@ -37,6 +20,24 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
     ```r
     ??regression
     ```
+
+# R language
+
+## Main differences to MATLAB
+
+* `x <- x + 10` instead of `x = x + 10`
+* Matrices A: `A[1, 3]` instead of `A(1, 3)`
+* comments with `#` instead of `%`
+* R is more structured: use `{` in the loop
+    ```r
+    for(i in 1:10){
+      # my code here
+    }
+    ```
+[Matlab - R](https://cran-r.c3sl.ufpr.br/doc/contrib/Hiebeler-matlabR.pdf)
+
+
+
 
 ## Object types
 [check](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)
