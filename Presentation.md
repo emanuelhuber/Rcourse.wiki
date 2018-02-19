@@ -241,6 +241,7 @@ See [Kuhlman and Igusquiza (2010)](https://doi.org/10.1016/j.jhydrol.2010.01.002
 * Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
 * interactive web apps (package `shiny`)
 * R package (code and/or data)
+* R can create interactive teaching modules: You can do it in the console with `swirl` or on the web with `Datamind`.
 
 
 # Check
