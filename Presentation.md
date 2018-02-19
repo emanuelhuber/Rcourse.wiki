@@ -127,6 +127,10 @@ Example with fake data
 - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
 
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
+
+![R is a GIS](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_is_a_GIS.png)
+
+
 [chapter 2 - geocomputation with R](https://bookdown.org/robinlovelace/geocompr/spatial-class.html)
 - download tiles webgis of Italy region
 - spatial interpolation
@@ -135,11 +139,19 @@ Example with fake data
    - [ipdw](https://cran.r-project.org/web/packages/ipdw/vignettes/ipdw2.html)
    - [automap package](http://www.numbertheory.nl/2013/02/17/automatic-spatial-interpolation-with-r-the-automap-package/)
    - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
+
+DEM processing
+![DEM processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_GIS01.png)
+
+Feature projection
+![Feature projection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_GIS_projection.png)
+
 ![switzerland regional demographics](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
 [link](https://timogrossenbacher.ch/2016/12/beautiful-thematic-maps-with-ggplot2-only/)
 
 ![SF Crime Map](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/map_SF_Crime2014.png)
 [link](http://sharpsightlabs.com/blog/mapping-san-francisco-crime/)
+
 
 
 ### Making and using bathymetric maps in R with `marmap`
