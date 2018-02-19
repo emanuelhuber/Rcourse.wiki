@@ -12,6 +12,7 @@ IEEE = Institute of Electrical and Electronics Engineers
 * can link C, C++, Fortran code
 * great for data analysis (Google, Airbnb, Facebook, Microsoft...)
 * high-quality graphics
+* object-oriented programming
 
 # R Environment: GUI and packages
 
