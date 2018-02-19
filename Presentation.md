@@ -127,7 +127,7 @@ Example with fake data
 - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
 
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
-      [chapter 2 - geocomputation with R](https://bookdown.org/robinlovelace/geocompr/spatial-class.html)
+[chapter 2 - geocomputation with R](https://bookdown.org/robinlovelace/geocompr/spatial-class.html)
 - download tiles webgis of Italy region
 - spatial interpolation
    - [gstat](http://rspatial.org/analysis/rst/4-interpolation.html)
