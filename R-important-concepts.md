@@ -74,6 +74,7 @@ See [getting help with R](https://www.r-project.org/help.html)
 third(second(first(x)))
 first(x) %>% second %>% third
 ```
+[source](https://bookdown.org/rdpeng/exdata/managing-data-frames-with-the-dplyr-package.html#section)
 
 - R language
     - Most important:
