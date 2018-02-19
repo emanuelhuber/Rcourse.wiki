@@ -136,7 +136,7 @@ Example with fake data
 ![switzerland regional demographics](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
 [link](https://timogrossenbacher.ch/2016/12/beautiful-thematic-maps-with-ggplot2-only/)
 
-![SF Crime Map](map_SF_Crime2014.png)(https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
+![SF Crime Map](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/map_SF_Crime2014.png)
 [link](http://sharpsightlabs.com/blog/mapping-san-francisco-crime/)
 
 
