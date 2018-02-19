@@ -112,6 +112,7 @@ Example with fake data
 
 ## time-series analysis + interpolation + visualisation
 [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
+
 ### Groundwater head from FEFLOW
 `P:/RKurs/...`
 ![time_series_head_analysis01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis01.png)
@@ -125,7 +126,7 @@ Example with fake data
     - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
     - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
 
-### [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
+## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
       [chapter 2 - geocomputation with R](https://bookdown.org/robinlovelace/geocompr/spatial-class.html)
     - download tiles webgis of Italy region
     - spatial interpolation
@@ -141,9 +142,15 @@ Example with fake data
 [link](http://sharpsightlabs.com/blog/mapping-san-francisco-crime/)
 
 
+### Making and using bathymetric maps in R with `marmap`
+[link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760912/)
+
 ## Image analysis and processing `imager`
 ![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
+
 [link](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html)
+[project website](https://dahtah.github.io/imager/)
+
 
 ## GPR data processing `RGPR`
 ![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing01.png)    
