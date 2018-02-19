@@ -1,12 +1,46 @@
+# Main differences to MATLAB
 
-Note <-, the directional “arrow” assignment symbol which creates a new object and assigns it to the value you have given.
+* `x <- x + 10` instead of `x = x + 10`
+* Matrices A: `A[1, 3]` instead of `A()`
+* comments with `#` instead of `%`
+* use `{` in the loop
+    ```r
+    for(i in 1:10){
+      # my code here
+    }
+    ```
+
+# Documentation
+
+## R packages - documentation
+Here example of a package documentation page: `https://cran.r-project.org/web/packages/sp/index.html`
+
+![Doc00](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_00.png)
+![Doc01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_01.png)
+![Doc02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_02.png)
+![Doc03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_03.png)
+![Doc04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/documentation_04.png)
 
 
-If you require help on any function, use the help command, e.g. help(plot). Because R users love being concise, this can also be written as ?plot. Feel free to use it at any point you would like more detail on a specific function (although R’s help files are famously cryptic for the un-initiated). Help on more general terms can be found using the ?? symbol. To test this, try typing ??regression.
 
+## Getting help
+* get help on the function `plot()`: 
+    ```r
+    help(plot)
+    ```
+    or 
+    ```r
+    ?plot
+    ```
+* get help on general terms
+    ```r
+    ??regression
+    ```
+
+## Object types
 [check](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)
 
-# Object types
+
 ![object types](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/object_types.png)
 
 * numeric, matrix, list, data.frame
