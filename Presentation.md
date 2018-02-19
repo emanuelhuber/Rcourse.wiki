@@ -124,6 +124,12 @@ Example with fake data
 ![switzerland regional demographics](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
 [link](https://timogrossenbacher.ch/2016/12/beautiful-thematic-maps-with-ggplot2-only/)
 
+### Groundwater head from FEFLOW
+`P:/RKurs/...`
+![time_series_head_analysis01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis01.png)
+![time_series_head_analysis02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis02.png)
+![time_series_head_analysis03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis03.png)
+![time_series_head_analysis04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis04.png)
 * GPR processing
     - Example: RGPR
 * Seismic data
