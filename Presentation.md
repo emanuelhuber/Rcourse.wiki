@@ -1,3 +1,16 @@
+# Structure
+* Talk:
+    1. Overview of R and potential use for AUG-group
+    2. Some important concept on R language
+* Resources
+    - for each task (on [https://emanuelhuber.github.io/Rcourse/](https://emanuelhuber.github.io/Rcourse/)
+        - list of best R-package
+        - cheat sheets
+        - online book/course/tutorial
+    - some tutorial on P:/RKurs (including data)
+* What happens next?
+
+
 # Programming language ranking by the IEEE (2017)
 IEEE = Institute of Electrical and Electronics Engineers
 [link to the IEEE ranking](https://spectrum.ieee.org/computing/software/the-2017-top-programming-languages)
