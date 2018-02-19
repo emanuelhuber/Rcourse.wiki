@@ -167,16 +167,16 @@ Feature projection
 [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760912/)
 
 ## Image analysis and processing 
-* `imager` [package](https://cran.r-project.org/web/packages/imager) (see [vignette](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html) and [project website](https://dahtah.github.io/imager/)
+* `imager` [package](https://cran.r-project.org/web/packages/imager) (see [vignette](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html) and [project website](https://dahtah.github.io/imager/))
     ![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
-* `EBImage` package (see [vignette](https://www.bioconductor.org/packages/3.7/bioc/vignettes/EBImage/inst/doc/EBImage-introduction.html)
+* `EBImage` package (see [vignette](https://www.bioconductor.org/packages/3.7/bioc/vignettes/EBImage/inst/doc/EBImage-introduction.html))
 
 
 
 ## GPR data processing `RGPR`
 ![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing01.png)    
-
-[source](https://github.com/emanuelhuber/RGPR)
+![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing02.png)
+[package](https://github.com/emanuelhuber/RGPR)
 [tutorial](http://emanuelhuber.github.io/RGPR/)
 
 ## Seismic data
