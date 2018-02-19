@@ -196,6 +196,7 @@ Feature projection
 ### Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
 ![RMODFLOW - head](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_head.png)  
 ![RMODFLOW - streamlines](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_particles.png)   
+![RMODFLOW - close-up](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_zoom.png)
 
 ### physically based lumped model to simulate groundwater fluctuations in response to precipitation and pumping: [package ambhasGW](https://cran.r-project.org/package=ambhasGW)  [Sekhar et al. (2017)](www.mdpi.com/2071-1050/10/1/26/pdf)
 
