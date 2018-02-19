@@ -160,18 +160,22 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
    - [automap package](http://www.numbertheory.nl/2013/02/17/automatic-spatial-interpolation-with-r-the-automap-package/)
    - [check that](https://mgimond.github.io/Spatial/interpolation-in-r.html)
 
-DEM processing
+### DEM processing
 ![DEM processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_GIS01.png)
 
-Feature projection
+### Feature projection
 ![Feature projection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_GIS_projection.png)
 
+### Maps
 ![switzerland regional demographics](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/demo/R_as_a_GIS.png)
 [link](https://timogrossenbacher.ch/2016/12/beautiful-thematic-maps-with-ggplot2-only/)
 
 ![SF Crime Map](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/map_SF_Crime2014.png)
 [link](http://sharpsightlabs.com/blog/mapping-san-francisco-crime/)
 
+### LiDAR
+R package for airborne LiDAR data manipulation and visualisation for forestry application
+[lidR](https://github.com/Jean-Romain/lidR)
 
 
 ### Making and using bathymetric maps in R with `marmap`
@@ -237,11 +241,21 @@ See [Kuhlman and Igusquiza (2010)](https://doi.org/10.1016/j.jhydrol.2010.01.002
 
 # Reporting
 
-* publication-quality figures (see also package `ggplot2`)
-* Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
-* interactive web apps (package `shiny`)
-* R package (code and/or data)
-* R can create interactive teaching modules: You can do it in the console with `swirl` or on the web with `Datamind`.
+## publication-quality figures (see also package `ggplot2`)
+Either:
+* `ggplot` and `ggplot2` and theirs cousins
+* or base `graphics`, `plot3D`
+* 3D interactive plot with `rgl` (based on OpenGL)
+    ```r
+    library(rgl)
+    demo(abundance) 
+    ```
+    ![rgl_demo](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rgl_demo.png)
+
+## Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
+## interactive web apps (package `shiny`)
+## R package (code and/or data)
+## R can create interactive teaching modules: You can do it in the console with `swirl` or on the web with `Datamind`.
 
 
 # Check
