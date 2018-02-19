@@ -23,6 +23,7 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
 See [getting help with R](https://www.r-project.org/help.html)
 
 # R language
+[Official documentation](https://cran.r-project.org/doc/manuals/r-devel/R-lang.html)
 
 ## Main differences to MATLAB
 
