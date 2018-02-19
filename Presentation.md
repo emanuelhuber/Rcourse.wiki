@@ -166,11 +166,11 @@ Feature projection
 ### Making and using bathymetric maps in R with `marmap`
 [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760912/)
 
-## Image analysis and processing `imager`
-![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
+## Image analysis and processing 
+* `imager` [package](https://cran.r-project.org/web/packages/imager) (see [vignette](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html) and [project website](https://dahtah.github.io/imager/)
+    ![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
+* `EBImage` package (see [vignette](https://www.bioconductor.org/packages/3.7/bioc/vignettes/EBImage/inst/doc/EBImage-introduction.html)
 
-[link](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html)
-[project website](https://dahtah.github.io/imager/)
 
 
 ## GPR data processing `RGPR`
