@@ -114,6 +114,7 @@ Example with fake data
 [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
 
 ### Detect anomalies in time series
+Estimate true value
 ![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_anomalydetection.png)
 [source](https://github.com/twitter/AnomalyDetection)
 
