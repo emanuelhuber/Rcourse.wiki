@@ -128,6 +128,14 @@ Example with fake data
 
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
 
+* `sf` package for spatial vector data. Binds to GDAL for reading and writing data, to GEOS for geometrical operations, and to Proj.4 for projection conversions and datum
+* `raster` package for raster, multi-band raster, ...
+* packages to interact with existing GIS software [link](http://jwhollister.com/r_landscape_tutorial/tutorial.html)
+    * spgrass6: Provides an interface between R and GRASS 6+. Allows for running R from within GRASS as well as running GRASS from within R.
+    * rgrass7: Same as spgrass6, but for the latest version of GRASS, GRASS 7.
+    * RPyGeo: A wrapper for accessing ArcGIS from R. Utilizes intermediate python scripts to fire up ArcGIS. Hasn’t been updated in some time.
+    * RSAGA: R interface to the command line version of SAGA GIS.
+
 ![R is a GIS](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_is_a_GIS.png)
 
 
