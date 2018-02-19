@@ -141,9 +141,12 @@ Example with fake data
 [link](http://sharpsightlabs.com/blog/mapping-san-francisco-crime/)
 
 
+## Image analysis and processing `imager`
+![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
+[link](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html)
+
 ## GPR data processing `RGPR`
 ![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing01.png)    
-![GPR data processing02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing02.png) 
 
 [source](https://github.com/emanuelhuber/RGPR)
 [tutorial](http://emanuelhuber.github.io/RGPR/)
