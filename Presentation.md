@@ -113,14 +113,15 @@ Example with fake data
 ## time-series analysis + interpolation + visualisation
 [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
 
-### Detect anomalies in time series
+### Detect anomalies in time-series
 Application: remove anomalies and estimate true values
 ![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_anomalydetection.png)
 [source](https://github.com/twitter/AnomalyDetection)
 
-Application: change in regime
-![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_breakoutdetection.png)
-[source](https://github.com/twitter/BreakoutDetection)
+### Detect changes in time-series
+
+![change detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_changedetection.png)
+package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 
 ### Groundwater head data from FEFLOW
