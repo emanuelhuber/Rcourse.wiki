@@ -75,6 +75,7 @@ IEEE = Institute of Electrical and Electronics Engineers
     - [`dplyr`: data transformation cheat sheet](https://github.com/rstudio/cheatsheets/raw/master/data-transformation.pdf)
 * **Tutorials/book**
     - [Tutorial: An introduction to data cleaning with R (53 p.)](https://cran.r-project.org/doc/contrib/de_Jonge+van_der_Loo-Introduction_to_data_cleaning_with_R.pdf)
+    - [Hands-On Data Science with R: Data Preparation](https://onepager.togaware.com/DataO.pdf)
     - [check `dplyr`-vignettes](https://cran.r-project.org/web/packages/dplyr/index.html)
     - [Tutorial: Regular Expressions in R](https://rstudio-pubs-static.s3.amazonaws.com/74603_76cd14d5983f47408fdf0b323550b846.html)
 
