@@ -50,9 +50,14 @@ IEEE = Institute of Electrical and Electronics Engineers
 
 
 # Data import/export
-
-![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
-
+* **Functions** from the R distribution
+    - `read.table()`, `scan()`, `readLines()`
+* **Package**
+    - [`readxl`](https://cran.r-project.org/web/packages/readxl/index.html) to import excel files
+* **Cheat sheet**
+    - 
+* **Tutorials/book**
+    - 
 
 
 # Data preparation
@@ -131,8 +136,27 @@ Example with fake data
          - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning), [another tutorial](https://rpubs.com/gaston/dendrograms)
          - k-means algorithm
 
-## time-series analysis + interpolation + visualisation
-[Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
+## time-series
+* **Functions** from the R distribution
+* **Package**
+    - "eXtensible Time Series" [`xts`](https://cran.r-project.org/web/packages/xts/index.html) that extends the [`zoo`](https://cran.r-project.org/web/packages/zoo/index.html) package
+    - [`zoo`](https://cran.r-project.org/web/packages/zoo/index.html) for regular and irregular Time Series
+    - [`lubridate`](https://cran.r-project.org/web/packages/lubridate/index.html) to deal with date and time
+* **Cheat sheet**
+    - [eXtensible Time Series: `xts`](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/xts_Cheat_Sheet_R.pdf)
+    - [How to deal with date and time: `lubridate` cheat sheet](https://github.com/rstudio/cheatsheets/raw/master/lubridate.pdf)
+* **Tutorials/book**
+    - [check `xts` vignettes](https://cran.r-project.org/web/packages/xts/index.html)
+    - [check `zoo` vignettes](https://cran.r-project.org/web/packages/zoo/index.html) 
+    - [Dates and Times Made Easy with `lubridate`](http://vita.had.co.nz/papers/lubridate.pdf)
+
+Check:
+- [Tutorial for Introductory Analysis of
+Daily Precipitation Data with hydroTSM](https://cran.r-project.org/web/packages/hydroTSM/vignettes/hydroTSM_Vignette-knitr.pdf)
+- [Tutorial: Time series analysis in R](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
+
+Bof:
+- [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
 
 ### Detect anomalies in time-series
 Application: remove anomalies and estimate true values
@@ -160,19 +184,30 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
 
-* `sf` package for spatial vector data. Binds to GDAL for reading and writing data, to GEOS for geometrical operations, and to Proj.4 for projection conversions and datum 
-    *will remplace sp/rgeos/rgdal in the long term* [link](https://github.com/r-spatial/sf/wiki/migrating)
-* `raster` package for raster, multi-band raster, ...
-* packages to interact with existing GIS software [link](http://jwhollister.com/r_landscape_tutorial/tutorial.html)
-    * spgrass6: Provides an interface between R and GRASS 6+. Allows for running R from within GRASS as well as running GRASS from within R.
-    * rgrass7: Same as spgrass6, but for the latest version of GRASS, GRASS 7.
-    * RPyGeo: A wrapper for accessing ArcGIS from R. Utilizes intermediate python scripts to fire up ArcGIS. Hasn’t been updated in some time.
-    * RSAGA: R interface to the command line version of SAGA GIS.
+* **Functions** from the R distribution
+    - `read.table()`, `scan()`, `readLines()`
+* **Package**
+    - [`sf`](https://cran.r-project.org/web/packages/sf/index.html) package for spatial vector data. Binds to GDAL for reading and writing data, to GEOS for geometrical operations, and to Proj.4 for projection conversions and datum (*will remplace sp/rgeos/rgdal in the long term* [link](https://github.com/r-spatial/sf/wiki/migrating))
+    - [`raster`](https://cran.r-project.org/web/packages/raster/index.html) package for raster, multi-band raster, ...
+    - [lidR](https://github.com/Jean-Romain/lidR) for airborne LiDAR data manipulation and visualization for forestry application
+    - packages to interact with existing GIS software [link](http://jwhollister.com/r_landscape_tutorial/tutorial.html)
+        - `spgrass6`: Provides an interface between R and GRASS 6+. Allows for running R from within GRASS as well as running GRASS from within R.
+        - `rgrass7`: Same as spgrass6, but for the latest version of GRASS, GRASS 7.
+        - `RPyGeo`: A wrapper for accessing ArcGIS from R. Utilizes intermediate python scripts to fire up ArcGIS. Hasn’t been updated in some time.
+        - `RSAGA`: R interface to the command line version of SAGA GIS.
+* **Cheat sheet**
+    - [eXtensible Time Series: `xts`](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/xts_Cheat_Sheet_R.pdf)
+    - [How to deal with date and time: `lubridate` cheat sheet](https://github.com/rstudio/cheatsheets/raw/master/lubridate.pdf)
+* **Tutorials/book**
+    - [Book: geocomputation with R](https://bookdown.org/robinlovelace/geocompr)
+    - [check `zoo` vignettes](https://cran.r-project.org/web/packages/zoo/index.html) 
+    - [Dates and Times Made Easy with `lubridate`](http://vita.had.co.nz/papers/lubridate.pdf)
+
 
 ![R is a GIS](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_is_a_GIS.png)
 
 
-[chapter 2 - geocomputation with R](https://bookdown.org/robinlovelace/geocompr/spatial-class.html)
+
 - download tiles webgis of Italy region
 - spatial interpolation
    - [gstat](http://rspatial.org/analysis/rst/4-interpolation.html)
