@@ -49,7 +49,7 @@ IEEE = Institute of Electrical and Electronics Engineers
  
 
 
-# Incredible R Data import/export
+# Data import/export
 
 ![R data import/export](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input.png)
 
