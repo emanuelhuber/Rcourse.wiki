@@ -55,13 +55,14 @@ IEEE = Institute of Electrical and Electronics Engineers
 
 
 
-# Data cleaning and tidying 
+# Data preparation
 - Concepts of data tidying are well explained in the chapter [Data Tidying](http://garrettgman.github.io/tidying/) from the book Data science with R. It uses the R package `tidyr`
 - [cheat sheet](https://sites.ualberta.ca/~ahamann/teaching/renr690/R_Cheat_Data.pdf)
 - [tutorial](http://garrettgman.github.io/tidying/)
 - [check that](https://blog.rstudio.com/2014/07/22/introducing-tidyr/)
 - a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
 - regular expression [cheat sheet](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf), [tutorial](https://rstudio-pubs-static.s3.amazonaws.com/74603_76cd14d5983f47408fdf0b323550b846.html)
+
 
 
 ### Data cleaning
@@ -74,12 +75,16 @@ IEEE = Institute of Electrical and Electronics Engineers
     x$COMPONENT <- sub(pattern, "", x$parameter)
     x$COMPONENT <- tolower(x$parameter)
     ```
-* detect typo errors:
+* detect typo errors > approximate string matching:
     ![dendrogram](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_cleaning_dendrogram.png)
+* remove duplicates
+* transform data (e.g., unit conversion: bar in meter)
+* correct for inconsistencies (e.g., negative temperature)
+* convert data type (e.g., character/numeric into date or factor)
+* deal with missing values (data imputation)
+* remove outliers
 
-
-
-### Data tidy
+### Data shaping (tidy data)
 
 Tidy data satisfies three rules ([see Data Science with R](http://garrettgman.github.io/tidying/)):
  * Each variable in the data set is placed in its own column
