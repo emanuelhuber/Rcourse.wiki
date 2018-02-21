@@ -159,15 +159,6 @@ Daily Precipitation Data with hydroTSM](https://cran.r-project.org/web/packages/
 Bof:
 - [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
 
-### Detect anomalies in time-series
-Application: remove anomalies and estimate true values
-![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_anomalydetection.png)
-[source](https://github.com/twitter/AnomalyDetection)
-
-### Detect changes in time-series
-
-![change detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_changedetection.png)
-package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 
 ### Groundwater head data from FEFLOW
@@ -177,6 +168,18 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 ![time_series_head_analysis03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis03.png)
 ![time_series_head_analysis04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis04.png)
 
+### Time series mining and clustering
+[Time series mining and clustering](https://rdatamining.wordpress.com/2011/08/23/time-series-analysis-and-mining-with-r/)
+
+### Detect anomalies in time-series
+Application: remove anomalies and estimate true values
+![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_anomalydetection.png)
+[source](https://github.com/twitter/AnomalyDetection)
+
+### Detect changes in time-series
+
+![change detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_changedetection.png)
+package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 - Example: NF-Fisch, CD-Experiment
 - Gaussian process (`GauProMod`)
