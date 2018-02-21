@@ -168,8 +168,15 @@ Bof:
 ![time_series_head_analysis03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis03.png)
 ![time_series_head_analysis04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis04.png)
 
+###
+[Extract Seasonal & Trend: using decomposition in R](https://anomaly.io/seasonal-trend-decomposition-in-r/)
+
 ### Time series mining and clustering
 [Time series mining and clustering](https://rdatamining.wordpress.com/2011/08/23/time-series-analysis-and-mining-with-r/)
+![additive decomposition](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/additive-decompose.png)
+![multiplicative decomposition](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/multiplicative-decompose.png)
+
+
 
 ### Detect anomalies in time-series
 Application: remove anomalies and estimate true values
