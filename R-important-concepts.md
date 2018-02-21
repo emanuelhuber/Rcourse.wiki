@@ -20,6 +20,7 @@ Here example of a package documentation page: `https://cran.r-project.org/web/pa
     ```r
     ??regression
     ```
+* ?? `library(help = "base")`
 See [getting help with R](https://www.r-project.org/help.html)
 
 # R language
