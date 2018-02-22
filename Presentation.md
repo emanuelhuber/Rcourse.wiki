@@ -277,7 +277,9 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 **Still missing**
 - TIN
-- watershed but check [that](https://gis.stackexchange.com/questions/182120/get-rivers-from-a-dem-raster)
+- watershed but 
+    - check [that](https://gis.stackexchange.com/questions/182120/get-rivers-from-a-dem-raster)
+    - check [how to compute flow accumulation](https://gis.stackexchange.com/questions/84309/what-algorithm-is-used-by-arcgis-watershed-tool)
 
 - download tiles webgis of Italy region
 - spatial interpolation
