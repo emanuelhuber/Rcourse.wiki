@@ -337,8 +337,8 @@ R package for airborne LiDAR data manipulation and visualisation for forestry ap
 [tutorial](http://emanuelhuber.github.io/RGPR/)
 
 ### Seismic data
-    - [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
-    - [eisis package](https://www.earth-surf-dynam-discuss.net/esurf-2017-75/esurf-2017-75.pdf)
+- [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
+- [eisis package](https://www.earth-surf-dynam-discuss.net/esurf-2017-75/esurf-2017-75.pdf)
     - [talk](http://www.unc.edu/~leesj/FETCH/GRAB/Vignettes/whyRbeam.pdf)
 
  <!-- 
@@ -358,16 +358,26 @@ functions, and stratigraphic diagrams.
 
  <!-- 
 ==========================================  -->
-# Modeling
+# Modeling/simulations
 
- <!-- 
- -----------------------------------------  -->  
+
+ <!--  -----------------------------------------  -->  
+## Statistical/stochastic models
+- probabilty distribution
+- Gaussian process/Kriging (`RandomFields`): account for correlation
+    - 3D subsurface heterogeneity model
+- point process and marked point process
+    - faults, `CBRDM`
+
+
+
+ <!--  -----------------------------------------  -->  
 ## Catchment flow simulation
     * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
     * `topmodel` and `dynatopmodel` packages
    
- <!-- 
- -----------------------------------------  -->    
+   
+ <!--  -----------------------------------------  -->    
 ## Groundwater head interpolation
 `GauProMod` with border constraint
 Gaussian process (Kriging)
@@ -377,29 +387,30 @@ See [Kuhlman and Igusquiza (2010)](https://doi.org/10.1016/j.jhydrol.2010.01.002
 
 
     
- <!-- 
- -----------------------------------------  -->      
-## Subsurface heterogeneity model
-    - Gaussian process (`RandomFields`)
-    - `CBRDM`
+   
     
-    
- <!-- 
- -----------------------------------------  -->    
+ <!-- -----------------------------------------  -->    
 ## Modflow > stochastic simulations
-### Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
+
+### Example: US-GS reproducible report [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
+
+### Example: subsurface flow mixing (personal code based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
 ![RMODFLOW - head](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_head.png)  
 ![RMODFLOW - streamlines](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_particles.png)   
 ![RMODFLOW - close-up](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_zoom.png)
 
+### Example: stochastic simulation (`gwModBac` personal code based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
+Groundwater flow simulation and particle tracking to forecast microbial concentration in a drinking water extraction well.
+
+**Show bacteria concentration paths**
+
+**Show bacteria concentration as a function of grid size**
+
 ### physically based lumped model to simulate groundwater fluctuations in response to precipitation and pumping: [package ambhasGW](https://cran.r-project.org/package=ambhasGW)  [Sekhar et al. (2017)](www.mdpi.com/2071-1050/10/1/26/pdf)
 
 
-* Misc
-    - spatial point process
 
- <!-- 
- -----------------------------------------  -->
+ <!--  -----------------------------------------  -->
 ## Reporting
 
 ### publication-quality figures (see also package `ggplot2`)
@@ -471,10 +482,11 @@ check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 
 ![github2](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/input/distributed-vc.png)
 
-- public/private repository
-- version control
-- project website
+**github**
+- a central location to store your code (public/private repositories)
 - fork, clone, pull request, merge request
+- version control (no more "true_final_version_3EHb")
+- project website, wiki, project bord (to manage tasks)
 
 > Open source means everyone can see my stupid mistakes (Karl Broman)
 
