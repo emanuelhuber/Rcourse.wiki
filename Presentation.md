@@ -272,9 +272,10 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 **Tool**
 - manipulation raster
 - manipulation feature 
+- raster interpolation:
+    - book: R_Applied Spatial Data Analysis with R.pdf (chap. 8, 8.11)
 
 **Still missing**
-- raster interpolation
 - TIN
 - watershed 
 
