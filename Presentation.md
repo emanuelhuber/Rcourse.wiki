@@ -280,6 +280,7 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 - watershed but 
     - check [that](https://gis.stackexchange.com/questions/182120/get-rivers-from-a-dem-raster)
     - check [how to compute flow accumulation](https://gis.stackexchange.com/questions/84309/what-algorithm-is-used-by-arcgis-watershed-tool)
+    - idea: use local structure tensor to compute direction and accumulation....
 
 - download tiles webgis of Italy region
 - spatial interpolation
