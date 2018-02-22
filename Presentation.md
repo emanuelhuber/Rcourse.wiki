@@ -10,15 +10,6 @@
     - some tutorial on P:/RKurs (including data)
 * What happens next?
 
-| Function	| What It Does	| Example |
-|-----------|---------------|----------|
-| `read.table()`	| Reads any tabular data where the columns are separated (for example by commas or tabs). You can specify the separator (for example, commas or tabs), as well as other arguments to precisely describe your data.	| `read.table(file = "filePath", sep = "\t", header = TRUE)` |
-| `read.csv()`	| A simplified version of read.table() with all the arguments preset to read CSV files, like Microsoft Excel spreadsheets.	| `read.csv(file = "filePath")` |
-| `scan()`	| Allows you finer control over the read process when your data isn’t tabular.	| `scan("filePath", skip = 1, nmax = 100)` |
-| readLines()``	| Reads text from a text file one line at a time.	| `readLines("filePath")` |
-| `read.fwf()`	| Read a file with dates in fixed-width format. In other words, each column in the data has a fixed number of characters.	| `read.fwf("filePath", widths = c(1, 2, 3)` |
-| `readxl::read_excel()` | To read excel files (xls and xlsx), from [`readxl`](https://cran.r-project.org/web/packages/readxl/index.html) package | `read_excel("filePath", sheet = "mtcars")`|
-
 
 # Programming language ranking by the IEEE (2017)
 IEEE = Institute of Electrical and Electronics Engineers
@@ -29,10 +20,11 @@ IEEE = Institute of Electrical and Electronics Engineers
 # Why R is so popular
 * free and open-source (no licence)
 * runs on Linux, Windows and MacOS.
+<!-- * accessible for everyone from everywhere -->
 * large community
-* many packages available that are documented
+* many packages available that are documented (help files + vignette)
 * can link C, C++, Fortran code
-* great for data analysis (Google, Airbnb, Facebook, Microsoft...)
+* excellent tools for data analysis (Google, Airbnb, Facebook, Microsoft...)
 * high-quality graphics
 * object-oriented programming
 
@@ -59,18 +51,20 @@ IEEE = Institute of Electrical and Electronics Engineers
 
 
 # Data import/export
-* **Functions** from the R distribution
-    - `read.table()`, `scan()`, `readLines()`
-* **Package**
-    - [`readxl`](https://cran.r-project.org/web/packages/readxl/index.html) to import excel files
-* **Cheat sheet**
-    - 
-* **Tutorials/book**
-    - 
+
+
+| Function	| What It Does	| Example |
+|-----------|---------------|----------|
+| `read.table()`	| Reads any tabular data where the columns are separated (for example by commas or tabs). You can specify the separator (for example, commas or tabs), as well as other arguments to precisely describe your data.	| `read.table(file = "filePath", sep = "\t", header = TRUE)` |
+| `read.csv()`	| A simplified version of read.table() with all the arguments preset to read CSV files, like Microsoft Excel spreadsheets.	| `read.csv(file = "filePath")` |
+| `scan()`	| Allows you finer control over the read process when your data isn’t tabular.	| `scan("filePath", skip = 1, nmax = 100)` |
+| readLines()``	| Reads text from a text file one line at a time.	| `readLines("filePath")` |
+| `read.fwf()`	| Read a file with dates in fixed-width format. In other words, each column in the data has a fixed number of characters.	| `read.fwf("filePath", widths = c(1, 2, 3)` |
+| `readxl::read_excel()` | To read excel files (xls and xlsx), from [`readxl`](https://cran.r-project.org/web/packages/readxl/index.html) package | `read_excel("filePath", sheet = "mtcars")`|
+
 
 
 # Data preparation
-
 
 <!--
 - a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
@@ -168,29 +162,52 @@ Daily Precipitation Data with hydroTSM](https://cran.r-project.org/web/packages/
 Bof:
 - [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
 
+### Importing and preparing time-series data
+* Import function (?)
+* Detect and remove anomalies in time-series
+    Application: remove anomalies and estimate true values
+    ![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_anomalydetection.png)
+    [source](https://github.com/twitter/AnomalyDetection)
+* fill in missing values (interpolation)
+* regular time-step
+    - smoothing
+    - decimate
 
-
-### Groundwater head data from FEFLOW
+### Visualizing 
+Example: Groundwater head data from FEFLOW (merci MM)
 `P:/RKurs/...`
 ![time_series_head_analysis01](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis01.png)
 ![time_series_head_analysis02](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis02.png)
 ![time_series_head_analysis03](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis03.png)
 ![time_series_head_analysis04](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/time_series_head_analysis04.png)
 
-###
-[Extract Seasonal & Trend: using decomposition in R](https://anomaly.io/seasonal-trend-decomposition-in-r/)
+### Statistics 
+* Daily, monthly, yearly values (cf. book: Analysis of ecological data with R)
+* Auto-correlation function (ACF) and Cross-correlation function (CCF)
+
+### Spectral analysis 
+* Fourier
+* SSA
+* ?
+
+### Regression, trend and seasonal components
+
+* Regression
+* trend and seasonal decomposition
+    * additive decomposition
+        ![additive decomposition](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/additive-decompose.png)
+    * multiplicative decomposition
+        ![multiplicative decomposition](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/multiplicative-decompose.png)
 
 ### Time series mining and clustering
 [Time series mining and clustering](https://rdatamining.wordpress.com/2011/08/23/time-series-analysis-and-mining-with-r/)
-![additive decomposition](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/additive-decompose.png)
-![multiplicative decomposition](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/multiplicative-decompose.png)
+
+* Compute distance between time-series 
+* Clustering
+* Vizualisation (e.g., MDS)
 
 
 
-### Detect anomalies in time-series
-Application: remove anomalies and estimate true values
-![anomaly detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_anomalydetection.png)
-[source](https://github.com/twitter/AnomalyDetection)
 
 ### Detect changes in time-series
 
