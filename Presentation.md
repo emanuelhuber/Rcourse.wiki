@@ -290,6 +290,8 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 ![DEM processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_GIS01.png)
 
 ### Feature projection
+[check graticules sf class](http://r-spatial.org/r/2017/01/12/newssf.html)
+
 ![Feature projection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_GIS_projection.png)
 
 ### Maps
