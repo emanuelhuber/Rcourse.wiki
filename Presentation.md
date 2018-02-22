@@ -12,21 +12,11 @@
 
 | Function	| What It Does	| Example |
 |-----------|---------------|----------|
-| read.table()	| Reads any tabular data where the columns are separated (for
-example by commas or tabs). You can specify the separator (for
-example, commas or tabs), as well as other arguments to precisely
-describe your data.	| `read.table(file = "filePath", sep = "\t",
-header = TRUE)` |
-| read.csv()	| A simplified version of read.table() with all
-the arguments preset to read CSV files, like Microsoft Excel
-spreadsheets.	| `read.csv(file = "filePath")` |
-| scan()	| Allows you finer control over the read process when your data
-isn’t tabular.	| `scan("filePath", skip = 1,
-nmax = 100)` |
+| read.table()	| Reads any tabular data where the columns are separated (for example by commas or tabs). You can specify the separator (for example, commas or tabs), as well as other arguments to precisely describe your data.	| `read.table(file = "filePath", sep = "\t", header = TRUE)` |
+| read.csv()	| A simplified version of read.table() with all the arguments preset to read CSV files, like Microsoft Excel spreadsheets.	| `read.csv(file = "filePath")` |
+| scan()	| Allows you finer control over the read process when your data isn’t tabular.	| `scan("filePath", skip = 1, nmax = 100)` |
 | readLines()	| Reads text from a text file one line at a time.	| `readLines("filePath")` |
-| read.fwf	| Read a file with dates in fixed-width format. In other words,
-each column in the data has a fixed number of characters.	| `read.fwf("filePath",
-widths = c(1, 2, 3)` |
+| read.fwf	| Read a file with dates in fixed-width format. In other words, each column in the data has a fixed number of characters.	| `read.fwf("filePath", widths = c(1, 2, 3)` |
 
 
 # Programming language ranking by the IEEE (2017)
