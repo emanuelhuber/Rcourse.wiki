@@ -10,14 +10,17 @@
     - some tutorial on P:/RKurs (including data)
 * What happens next?
 
+ <!-- 
+==========================================  -->
+# Introduction
 
-# Programming language ranking by the IEEE (2017)
+## Programming language ranking by the IEEE (2017)
 IEEE = Institute of Electrical and Electronics Engineers
 [link to the IEEE ranking](https://spectrum.ieee.org/computing/software/the-2017-top-programming-languages)
 
 ![R sixth top programming language](https://spectrum.ieee.org/image/MjkyNzIzNQ.jpeg)
 
-# Why R is so popular
+## Why R is so popular
 * free and open-source (no licence)
 * runs on Linux, Windows and MacOS.
 <!-- * accessible for everyone from everywhere -->
@@ -28,18 +31,20 @@ IEEE = Institute of Electrical and Electronics Engineers
 * high-quality graphics
 * object-oriented programming
 
-# R Environment: GUI and packages
+## R Environment: GUI and packages
 
 ![Package](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/packages.png)
 
 
-# R task views
+## R task views
 * **More than 12'000 packages!**
 * Where is the "hydrogeology" task?!
 
 ![R Cran task view](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rcran-task-view.png)
 
 
+ <!-- 
+==========================================  -->
 # Potential use of R for AUG group
 * all-in-one tool
 * no licence 
@@ -49,7 +54,8 @@ IEEE = Institute of Electrical and Electronics Engineers
 ![workflow](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/workflow.png)
  
 
-
+ <!-- 
+==========================================  -->
 # Data import/export
 
 
@@ -63,14 +69,18 @@ IEEE = Institute of Electrical and Electronics Engineers
 | `readxl::read_excel()` | To read excel files (xls and xlsx), from [`readxl`](https://cran.r-project.org/web/packages/readxl/index.html) package | `read_excel("filePath", sheet = "mtcars")`|
 
 
-
+ <!-- 
+==========================================  -->
 # Data preparation
 
 <!--
 - a more robsust data.table class: [tibble - package reference](http://tibble.tidyverse.org/reference/index.html)
 -->
 
-### Data cleaning
+
+ <!-- 
+ -----------------------------------------  -->
+## Data cleaning
 * **Package**
     - [`dplyr`](https://cran.r-project.org/web/packages/dplyr/index.html)
 * **Cheat sheet**
@@ -97,11 +107,16 @@ IEEE = Institute of Electrical and Electronics Engineers
 * remove duplicates
 * transform data (e.g., unit conversion: bar in meter)
 * correct for inconsistencies (e.g., negative temperature)
-* convert data type (e.g., character/numeric into date or factor)
+* convert data type 
+    - character/numeric into date or factor
+    - `-`, `unbekannt`, `-999` into `r NA`
 * deal with missing values (data imputation)
 * remove outliers
 
-### Data shaping (tidy data)
+
+ <!-- 
+ -----------------------------------------  -->
+## Data shaping (tidy data)
 * **Package**
     - [`tidyr`](https://cran.r-project.org/web/packages/tidyr/index.html)
 * **Cheat sheet**
@@ -126,9 +141,13 @@ Example with fake data
     ```
     ![tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_tidy.png)
 
-
+    
+ <!-- 
+==========================================  -->
 # Data analysis and processing
 
+ <!-- 
+ -----------------------------------------  -->
 ## Data analysis
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
@@ -140,6 +159,9 @@ Example with fake data
          - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning), [another tutorial](https://rpubs.com/gaston/dendrograms)
          - k-means algorithm
 
+         
+<!-- 
+ -----------------------------------------  -->
 ## time-series
 * **Functions** from the R distribution
 * **Package**
@@ -184,6 +206,7 @@ Example: Groundwater head data from FEFLOW (merci MM)
 ### Statistics 
 * Daily, monthly, yearly values (cf. book: Analysis of ecological data with R)
 * Auto-correlation function (ACF) and Cross-correlation function (CCF)
+* empirical cumulative distribution function
 
 ### Spectral analysis 
 * Fourier
@@ -219,6 +242,9 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
 - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
 
+
+ <!-- 
+ -----------------------------------------  -->
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
 
 * **Functions** from the R distribution
@@ -243,7 +269,14 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 ![R is a GIS](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/R_is_a_GIS.png)
 
+**Tool**
+- manipulation raster
+- manipulation feature 
 
+**Still missing**
+- raster interpolation
+- TIN
+- watershed 
 
 - download tiles webgis of Italy region
 - spatial interpolation
@@ -274,24 +307,42 @@ R package for airborne LiDAR data manipulation and visualisation for forestry ap
 ### Making and using bathymetric maps in R with `marmap`
 [link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760912/)
 
+
+ <!-- 
+ -----------------------------------------  -->
 ## Image analysis and processing 
-* `imager` [package](https://cran.r-project.org/web/packages/imager) (see [vignette](https://cran.r-project.org/web/packages/imager/vignettes/gettingstarted.html) and [project website](https://dahtah.github.io/imager/))
-    ![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
-* `EBImage` package (see [vignette](https://www.bioconductor.org/packages/3.7/bioc/vignettes/EBImage/inst/doc/EBImage-introduction.html))
+* **Package**
+    - [`imager`](https://cran.r-project.org/web/packages/imager/index.html) 
+    - [`EBImage`](https://cran.r-project.org/web/packages/EBImage/index.html) 
+    
 
+* **Cheat sheet**
+    - [eXtensible Time Series: `xts`](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/xts_Cheat_Sheet_R.pdf)
+    - [How to deal with date and time: `lubridate` cheat sheet](https://github.com/rstudio/cheatsheets/raw/master/lubridate.pdf)
+* **Tutorials/book**
+    - [check `imager` vignettes](https://cran.r-project.org/web/packages/imager/index.html) 
+    - [`imager` project website](https://dahtah.github.io/imager/)
+    - [check `EBImage` vignettes](https://www.bioconductor.org/packages/3.7/bioc/vignettes/EBImage/inst/doc/EBImage-introduction.html))
 
+ Image processin with `imager`
+ ![image processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/image_processing.png)
 
-## GPR data processing `RGPR`
+ <!-- 
+ -----------------------------------------  -->
+## Geophysics
+### GPR data processing `RGPR`
 ![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing01.png)    
 ![GPR data processing](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GPR_processing02.png)
 [package](https://github.com/emanuelhuber/RGPR)
 [tutorial](http://emanuelhuber.github.io/RGPR/)
 
-## Seismic data
+### Seismic data
     - [seimic data analysis and processing](http://mazamascience.com/Classes/IRIS_2015/)
     - [eisis package](https://www.earth-surf-dynam-discuss.net/esurf-2017-75/esurf-2017-75.pdf)
     - [talk](http://www.unc.edu/~leesj/FETCH/GRAB/Vignettes/whyRbeam.pdf)
 
+ <!-- 
+ -----------------------------------------  -->
 ## Database 
 - quality control: detect "outliers", bad quality data, errors
 - statistics, plots, reporting
@@ -304,22 +355,37 @@ R package for airborne LiDAR data manipulation and visualisation for forestry ap
 constrained clustering, WA, WAPLS, IKFA, MLRC and MAT transfer
 functions, and stratigraphic diagrams.
 
+
+ <!-- 
+==========================================  -->
 # Modeling
 
-* Subsurface heterogeneity model
-    - Gaussian process (`RandomFields`)
-    - `CBRDM`
+ <!-- 
+ -----------------------------------------  -->  
+## Catchment flow simulation
+    * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
+    * `topmodel` and `dynatopmodel` packages
+   
+ <!-- 
+ -----------------------------------------  -->    
 ## Groundwater head interpolation
 `GauProMod` with border constraint
 Gaussian process (Kriging)
 See [Kuhlman and Igusquiza (2010)](https://doi.org/10.1016/j.jhydrol.2010.01.002)
 
-![RMODFLOW - close-up](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GP_head_interpolation.png)
+![GW head interpolation](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/GP_head_interpolation.png)
 
-* Catchment flow simulation
-    * RRAWFLOW: Rainfall-Response Aquifer and Watershed Flow Model 
-    * `topmodel` and `dynatopmodel` packages
 
+    
+ <!-- 
+ -----------------------------------------  -->      
+## Subsurface heterogeneity model
+    - Gaussian process (`RandomFields`)
+    - `CBRDM`
+    
+    
+ <!-- 
+ -----------------------------------------  -->    
 ## Modflow > stochastic simulations
 ### Example: subsurface flow mixing (based on code from [https://github.com/USGS-R/wrv](https://github.com/USGS-R/wrv)
 ![RMODFLOW - head](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/RMODFLOW_head.png)  
@@ -332,9 +398,11 @@ See [Kuhlman and Igusquiza (2010)](https://doi.org/10.1016/j.jhydrol.2010.01.002
 * Misc
     - spatial point process
 
-# Reporting
+ <!-- 
+ -----------------------------------------  -->
+## Reporting
 
-## publication-quality figures (see also package `ggplot2`)
+### publication-quality figures (see also package `ggplot2`)
 Either:
 * `ggplot` and `ggplot2` and theirs cousins
 * or base `graphics`, `plot3D`
@@ -345,10 +413,10 @@ Either:
     ```
     ![rgl_demo](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/rgl_demo.png)
 
-## Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
-## interactive web apps (package `shiny`)
-## R package (code and/or data)
-## R can create interactive teaching modules: You can do it in the console with `swirl` or on the web with `Datamind`.
+- Report/presentation/book: HTML/PDF (packages `RMarkdown` and `knitr`)
+- interactive web apps (package `shiny`)
+- R package (code and/or data)
+- R can create interactive teaching modules: You can do it in the console with `swirl` or on the web with `Datamind`.
 
 
 # Check
@@ -385,7 +453,8 @@ ends.
 check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 
 
-
+ <!-- 
+==========================================  -->
 # Great tool for coding, reporting and code maintaining
 
 ## RStudio
@@ -410,7 +479,9 @@ check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 > Open source means everyone can see my stupid mistakes (Karl Broman)
 
 > Version control means everyone can see every stupid mistake I’ve ever made (Karl Broman)
-    
+ 
+ <!-- 
+ -----------------------------------------  -->
 ## Reproducible research (1)
 
 > Karl -- this is very interesting ,
@@ -424,6 +495,8 @@ check [check](http://uribo.github.io/rpkg_showcase/date_and_time/zoo.html)
 
 from Karl Broman
 
+ <!-- 
+ -----------------------------------------  -->
 ## Reproducible research (2)
 from Karl Broman
 
