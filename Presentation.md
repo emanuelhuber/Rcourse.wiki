@@ -277,7 +277,7 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
 **Still missing**
 - TIN
-- watershed 
+- watershed but check [that](https://gis.stackexchange.com/questions/182120/get-rivers-from-a-dem-raster)
 
 - download tiles webgis of Italy region
 - spatial interpolation
