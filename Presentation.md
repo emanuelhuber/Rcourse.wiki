@@ -114,8 +114,7 @@ IEEE = Institute of Electrical and Electronics Engineers
 * remove outliers
 
 
- <!-- 
- -----------------------------------------  -->
+ <!-- -----------------------------------------  -->
 ## Data shaping (tidy data)
 * **Package**
     - [`tidyr`](https://cran.r-project.org/web/packages/tidyr/index.html)
@@ -142,12 +141,10 @@ Example with fake data
     ![tidy data](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/data_tidying_table_tidy.png)
 
     
- <!-- 
-==========================================  -->
+ <!-- ==========================================  -->
 # Data analysis and processing
 
- <!-- 
- -----------------------------------------  -->
+ <!-- -----------------------------------------  -->
 ## Data analysis
 * data analysis
     - statistics: [check](https://www.hydrology.uni-kiel.de/de/mitarbeiter/Statistics)
@@ -160,8 +157,7 @@ Example with fake data
          - k-means algorithm
 
          
-<!-- 
- -----------------------------------------  -->
+<!-- -----------------------------------------  -->
 ## time-series
 * **Functions** from the R distribution
 * **Package**
@@ -213,6 +209,9 @@ Example: Groundwater head data from FEFLOW (merci MM)
 * SSA
 * ?
 
+### Impulse response function 
+
+
 ### Regression, trend and seasonal components
 
 * Regression
@@ -243,8 +242,7 @@ package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
 
 
- <!-- 
- -----------------------------------------  -->
+ <!-- -----------------------------------------  -->
 ## [R is a GIS software](ftp://ftp.bgc-jena.mpg.de/pub/outgoing/mforkel/Rcourse/spatialR_2015.pdf) (sp, rgeos, raster, rgdal) see also `sf` : [chjeck](https://cran.r-project.org/web/packages/sf/vignettes/sf1.html)
 
 * **Functions** from the R distribution
