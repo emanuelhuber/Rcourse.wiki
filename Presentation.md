@@ -247,7 +247,9 @@ Check RRAWFLOW package
 ![change detection](https://github.com/emanuelhuber/Rcourse/blob/gh-pages/imgPres/TS_changedetection.png)
 package [`changepoint`](https://cran.r-project.org/web/packages/changepoint)
 
-- Example: NF-Fisch, CD-Experiment
+- Example: NF-Fisch
+    Plot CP1 against CP2 and CP3: ellipses
+- CD-Experiment
 - Gaussian process (`GauProMod`)
 - [time-series cleanup](https://cran.r-project.org/web/packages/waterData/vignettes/vignette.pdf)
 - [time-series](http://www.css.cornell.edu/faculty/dgr2/teach/R/R_ts.pdf)
