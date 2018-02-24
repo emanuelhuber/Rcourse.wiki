@@ -186,6 +186,8 @@ Check package for time-series processing:
 * pracma 
 * signal
 
+Can lubbridate handle summer time and winter time ?
+
 ### Importing and preparing time-series data
 * Import function (?)
 * Detect and remove anomalies in time-series
