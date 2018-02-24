@@ -202,6 +202,7 @@ Example: Groundwater head data from FEFLOW (merci MM)
 ### Statistics 
 * Daily, monthly, yearly values (cf. book: Analysis of ecological data with R)
 * Auto-correlation function (ACF) and Cross-correlation function (CCF)
+    See ARIMA model [tutorial](https://www.analyticsvidhya.com/blog/2015/12/complete-tutorial-time-series-modeling/)
 * empirical cumulative distribution function
 
 ### Spectral analysis 
