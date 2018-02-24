@@ -156,6 +156,8 @@ Example with fake data
          - dendrogram [nice tutorial](http://www.sthda.com/english/wiki/beautiful-dendrogram-visualizations-in-r-5-must-known-methods-unsupervised-machine-learning), [another tutorial](https://rpubs.com/gaston/dendrograms)
          - k-means algorithm
 
+
+## Sensitivity analysis 
          
 <!-- -----------------------------------------  -->
 ## time-series
