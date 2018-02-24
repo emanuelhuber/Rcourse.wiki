@@ -211,6 +211,7 @@ Example: Groundwater head data from FEFLOW (merci MM)
 * Fourier
 * SSA
 * ?
+* wavelet analysis
 
 ### Impulse response function 
 Check RRAWFLOW package 
