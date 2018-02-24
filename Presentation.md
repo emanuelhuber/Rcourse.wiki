@@ -182,6 +182,10 @@ Daily Precipitation Data with hydroTSM](https://cran.r-project.org/web/packages/
 Bof:
 - [Packages for Getting started with time-series analysis in R](https://www.r-bloggers.com/packages-for-getting-started-with-time-series-analysis-in-r/)
 
+Check package for time-series processing:
+* pracma 
+* signal
+
 ### Importing and preparing time-series data
 * Import function (?)
 * Detect and remove anomalies in time-series
