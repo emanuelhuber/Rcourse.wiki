@@ -66,6 +66,8 @@ See [getting help with R](https://www.r-project.org/help.html)
     - `isS4()`, `getSlots()`, `slotNames()`
 * attributes()
 
+`methods(class = "sf")`
+
 # Namespace
 `packageName::functionName()`
 
